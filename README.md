@@ -1,4 +1,4 @@
-# 硅基流动 + MCP + ZRDDS 最小闭环 Demo
+# 硅基流动 + MCP + ZRDDS Demo
 
 ## 创建独立 ZRDDS 服务
 
