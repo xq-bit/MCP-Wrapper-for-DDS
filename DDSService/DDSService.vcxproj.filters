@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="adapter_code_generator.cpp"><Filter>源文件</Filter></ClCompile>
+    <ClCompile Include="dds_service_coordinator.cpp"><Filter>源文件</Filter></ClCompile>
+    <ClCompile Include="domain_participant_manager.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="dds_service_registry.cpp"><Filter>源文件</Filter></ClCompile>
+    <ClCompile Include="topic_manager.cpp"><Filter>源文件</Filter></ClCompile>
+    <ClCompile Include="publication_manager.cpp"><Filter>源文件</Filter></ClCompile>
+    <ClCompile Include="qos_config.cpp"><Filter>源文件</Filter></ClCompile>
+    <ClCompile Include="subscription_manager.cpp"><Filter>源文件</Filter></ClCompile>
+    <ClCompile Include="task_manager.cpp"><Filter>源文件</Filter></ClCompile>
+    <ClCompile Include="dds_event_manager.cpp"><Filter>源文件</Filter></ClCompile>
+    <ClCompile Include="resource_metrics.cpp"><Filter>源文件</Filter></ClCompile>
+    <ClCompile Include="service_protocol.cpp"><Filter>源文件</Filter></ClCompile>
+    <ClCompile Include="service_utils.cpp"><Filter>源文件</Filter></ClCompile>
+    <ClCompile Include="service_cleanup.cpp"><Filter>源文件</Filter></ClCompile>
+    <ClCompile Include="idl_request_handler.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="type_adapter_manager.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="idl_adapter_schema.cpp"><Filter>源文件</Filter></ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="adapter_code_generator.h"><Filter>头文件</Filter></ClInclude>
+    <ClInclude Include="dds_service_coordinator.h"><Filter>头文件</Filter></ClInclude>
+    <ClInclude Include="domain_participant_manager.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="dds_service_registry.h"><Filter>头文件</Filter></ClInclude>
+    <ClInclude Include="topic_manager.h"><Filter>头文件</Filter></ClInclude>
+    <ClInclude Include="publication_manager.h"><Filter>头文件</Filter></ClInclude>
+    <ClInclude Include="qos_config.h"><Filter>头文件</Filter></ClInclude>
+    <ClInclude Include="subscription_manager.h"><Filter>头文件</Filter></ClInclude>
+    <ClInclude Include="task_manager.h"><Filter>头文件</Filter></ClInclude>
+    <ClInclude Include="dds_event_manager.h"><Filter>头文件</Filter></ClInclude>
+    <ClInclude Include="resource_metrics.h"><Filter>头文件</Filter></ClInclude>
+    <ClInclude Include="discovery_utils.h"><Filter>头文件</Filter></ClInclude>
+    <ClInclude Include="dds_service_modules.h"><Filter>头文件</Filter></ClInclude>
+    <ClInclude Include="service_utils.h"><Filter>头文件</Filter></ClInclude>
+    <ClInclude Include="idl_request_handler.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="type_adapter_manager.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="idl_adapter_schema.h"><Filter>头文件</Filter></ClInclude>
+    <ClInclude Include="idl_pipeline_core.h"><Filter>头文件</Filter></ClInclude>
+  </ItemGroup>
+</Project>

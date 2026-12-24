@@ -1,0 +1,5 @@
+struct TestA{
+    long id; //@key
+    long value;
+    string name;
+};

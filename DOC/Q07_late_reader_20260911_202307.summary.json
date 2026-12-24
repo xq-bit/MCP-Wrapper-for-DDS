@@ -1,0 +1,18 @@
+{
+  "topic_name": "Q07_LATE_20260911_202307",
+  "domain_id": 200,
+  "sessions": {
+    "5179": "chat-1a31487a383e4bcebfaaff745bbb8cd5",
+    "5180": "chat-9e5f4d6844d04bbda52f1d3949a230a9"
+  },
+  "5179": {
+    "participant_id": 4,
+    "topic_id": 2,
+    "publisher_id": 2
+  },
+  "5180": {
+    "participant_id": 3
+  },
+  "status": "stopped",
+  "error": "5180 register_type_adapter: 调用/参数/后端结果未通过，详见 JSONL"
+}

@@ -1,0 +1,539 @@
+/* The same motion vocabulary across navigation, work surfaces and feedback. */
+.app-rail nav .selection-indicator {
+  background: #3b444a;
+  border: 1px solid #ffffff08;
+  border-radius: 6px;
+}
+.app-rail nav .selection-indicator::before {
+  content: '';
+  position: absolute;
+  width: 2px;
+  height: 17px;
+  top: calc(50% - 8px);
+  left: -7px;
+  background: #c3af8b;
+  border-radius: 2px;
+}
+.nav-item.active:hover {
+  background: #ffffff04;
+}
+.tab-strip .selection-indicator {
+  border-bottom: 2px solid var(--accent);
+}
+.tab-strip button.active::after {
+  display: none;
+}
+.setup-steps .selection-indicator {
+  background: #fff;
+  border: 1px solid #e1e5df;
+  border-radius: 6px;
+  box-shadow: 0 2px 4px #26322d03;
+}
+.setup-steps > button {
+  position: relative;
+}
+.nav-item,
+.tab-strip button,
+.setup-steps > button {
+  isolation: isolate;
+}
+.setup-steps > button > .ui-icon {
+  transition:
+    transform var(--motion-panel) var(--ease-settle),
+    color var(--motion-fast);
+  transform: translateX(-3px);
+}
+.setup-steps > button.active > .ui-icon {
+  color: var(--accent);
+  transform: translateX(0);
+}
+
+/* Display type gives the headings a different voice from the operational UI. */
+@font-face {
+  font-family: 'DDS Display';
+  src: url('/fonts/noto-serif-sc-display.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+}
+:root {
+  --display: 'DDS Display', 'Noto Serif SC', 'Songti SC', 'SimSun', serif;
+}
+.workspace-shell {
+  overflow: hidden;
+}
+.page-heading h1 {
+  font-family: var(--display);
+  font-weight: 500;
+  font-size: 32px;
+  letter-spacing: 0.3px;
+}
+.form-title h2,
+.build-heading h2 {
+  font-family: var(--display);
+  font-weight: 500;
+  letter-spacing: 0;
+}
+/* A readable communication example beside the welcome title. */
+.chat-stage {
+  box-shadow: 0 3px 16px #202a2603;
+}
+.chat-welcome {
+  padding: clamp(26px, 6vh, 66px) 0 26px;
+}
+.welcome-composition {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(340px, 1.12fr);
+  align-items: center;
+  gap: 28px;
+}
+.welcome-copy > .section-caption {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font: 9px var(--mono);
+  letter-spacing: 1.5px;
+  color: #818985;
+}
+.welcome-copy > .section-caption i {
+  width: 5px;
+  height: 5px;
+  background: #9d8969;
+  border-radius: 1px;
+}
+.chat-welcome h2 {
+  font-family: var(--display);
+  font-size: clamp(33px, 3.1vw, 43px);
+  font-weight: 400;
+  line-height: 1.55;
+  letter-spacing: -0.4px;
+  margin-top: 24px;
+}
+.chat-welcome h2 > span {
+  display: block;
+  color: #7a8581;
+}
+.chat-welcome h2 > span:first-child {
+  color: var(--ink);
+}
+.chat-welcome p {
+  font-size: 13px;
+  line-height: 1.95;
+  margin-top: 19px;
+}
+.prompt-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 48px;
+  margin-bottom: 16px;
+  color: #737c79;
+  font-size: 11px;
+}
+.prompt-heading > span:last-child {
+  font: 9px var(--mono);
+  color: #909794;
+  letter-spacing: 1.4px;
+}
+.quick-prompts {
+  margin-top: 0;
+  gap: 0 28px;
+}
+.quick-prompts button {
+  position: relative;
+  padding: 13px 2px;
+  min-height: 64px;
+  border-color: #e3e6e0;
+}
+.quick-prompts button::after {
+  content: '';
+  position: absolute;
+  top: -1px;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: #87928d;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform var(--motion-panel) var(--ease-settle);
+}
+.quick-prompts button:hover:not(:disabled)::after,
+.quick-prompts button:focus-visible::after {
+  transform: scaleX(1);
+}
+.quick-prompts button:hover {
+  background: transparent;
+}
+.prompt-index {
+  font: 10px var(--mono);
+  color: #909c96;
+}
+.quick-prompts .ui-icon {
+  color: #7c8982;
+}
+.quick-prompts button > span:nth-child(2),
+.quick-prompts .ui-icon {
+  transition:
+    transform var(--motion-panel) var(--ease-settle),
+    color var(--motion-fast);
+}
+.quick-prompts button:hover:not(:disabled) > span:nth-child(2) {
+  transform: translateX(3px);
+}
+.quick-prompts button:hover:not(:disabled) > .ui-icon {
+  transform: translate(2px, -2px);
+  color: var(--ink);
+}
+.chat-composer {
+  border-color: #d8ddda;
+  box-shadow: 0 3px 10px #293d2e05;
+  transition:
+    border-color var(--motion-fast),
+    box-shadow var(--motion-panel);
+}
+.chat-composer:focus-within {
+  border-color: #8a9d9d;
+  box-shadow:
+    0 4px 18px #344a4010,
+    0 0 0 2px #84968d09;
+}
+.chat-composer textarea::placeholder {
+  color: #89918d;
+}
+.send-button:disabled {
+  opacity: 1;
+  background: #e8ece9;
+  color: #9ba6a0;
+}
+.conversation-entry {
+  transition:
+    background var(--motion-fast),
+    border-color var(--motion-fast);
+}
+
+/* Readable task labels, with exact protocol identifiers kept directly below. */
+.task-row strong {
+  font-weight: 500;
+  font-size: 14px;
+}
+.task-row small {
+  font: 10px/1.7 var(--mono);
+  color: #7d8782;
+}
+.task-id-divider {
+  padding: 0 5px;
+  color: #bac1bc;
+}
+.task-row.selected {
+  background: #f4f6f3;
+  border-color: #dce3dc;
+}
+.task-detail .panel-heading h2 {
+  font: 500 20px/1.5 var(--ui);
+}
+.task-operation-code {
+  display: block;
+  font: 10px var(--mono);
+  color: #818b87;
+  margin-top: 6px;
+}
+.progress-header strong {
+  font:
+    400 45px/1.1 'Segoe UI',
+    var(--ui);
+  letter-spacing: -1.8px;
+}
+.progress-header strong small {
+  font-size: 14px;
+  letter-spacing: 0;
+  color: #909b95;
+}
+.mini-progress i,
+.progress-track i {
+  background: #788d88;
+  transition:
+    width 300ms var(--ease-settle),
+    background var(--motion-panel);
+}
+.task-detail-body[data-status='succeeded'] .progress-track i {
+  background: var(--success);
+}
+.task-detail-body[data-status='failed'] .progress-track i {
+  background: var(--danger);
+}
+.task-detail-body[data-status='cancelled'] .progress-track i {
+  background: #949c98;
+}
+.progress-track {
+  height: 3px;
+  margin-top: 22px;
+}
+.detail-grid {
+  margin: 30px 0;
+  gap: 24px;
+}
+.result-heading {
+  background: #f0f2f0;
+  color: #69746e;
+}
+.result-heading > span:last-child {
+  color: #89958e;
+}
+.task-detail pre {
+  color: #56645e;
+  background: #f8f9f7;
+  border-color: #e9ece6;
+}
+
+/* Immediate controls, with motion scoped to controls that can actually act. */
+.primary-button,
+.secondary-button,
+.ghost-button,
+.danger-button,
+.send-button,
+.icon-button,
+.new-session {
+  transition:
+    background var(--motion-fast),
+    border-color var(--motion-fast),
+    color var(--motion-fast),
+    transform var(--motion-fast) var(--ease-settle),
+    box-shadow var(--motion-fast);
+}
+.primary-button:active:not(:disabled),
+.secondary-button:active:not(:disabled),
+.ghost-button:active:not(:disabled),
+.danger-button:active:not(:disabled),
+.send-button:active:not(:disabled),
+.icon-button:active:not(:disabled),
+.new-session:active:not(:disabled) {
+  transform: translateY(1px) scale(0.985);
+}
+.primary-button > .ui-icon:last-child,
+.text-button > .ui-icon:last-child {
+  transition: transform var(--motion-panel) var(--ease-settle);
+}
+.primary-button:hover:not(:disabled) > .ui-icon:last-child,
+.text-button:hover:not(:disabled) > .ui-icon:last-child {
+  transform: translateX(2px);
+}
+details > summary > .ui-icon:last-child {
+  transition: transform var(--motion-panel) var(--ease-settle);
+}
+details[open] > summary > .ui-icon:last-child {
+  transform: rotate(180deg);
+}
+details[open] > pre {
+  animation: detail-in 180ms var(--ease-settle);
+}
+.runtime-menu[open] .runtime-popover {
+  animation: popover-in 180ms var(--ease-settle);
+  transform-origin: top right;
+}
+.processing-bars {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  height: 18px;
+}
+.processing-bars i {
+  width: 2px;
+  height: 10px;
+  background: #6e817b;
+  border-radius: 2px;
+  animation: processing 1000ms ease-in-out infinite;
+}
+.processing-bars i:nth-child(2) {
+  animation-delay: 120ms;
+}
+.processing-bars i:nth-child(3) {
+  animation-delay: 240ms;
+}
+@keyframes processing {
+  0%,
+  100% {
+    transform: scaleY(0.45);
+    opacity: 0.55;
+  }
+  50% {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+}
+@keyframes detail-in {
+  from {
+    opacity: 0.2;
+    transform: translateY(-3px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes popover-in {
+  from {
+    opacity: 0;
+    transform: translateY(-4px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+.drawer-enter-active,
+.drawer-leave-active {
+  transition:
+    transform 280ms var(--ease-settle),
+    opacity 200ms;
+}
+.drawer-enter-from,
+.drawer-leave-to {
+  transform: translateX(32px);
+  opacity: 0;
+}
+.drawer-leave-active,
+.toast-leave-active,
+.backdrop-leave-active {
+  pointer-events: none;
+}
+.backdrop-enter-active,
+.backdrop-leave-active {
+  transition: opacity 220ms;
+}
+.backdrop-enter-from,
+.backdrop-leave-to {
+  opacity: 0;
+}
+.toast-enter-active,
+.toast-leave-active {
+  transition:
+    transform var(--motion-panel) var(--ease-settle),
+    opacity 160ms;
+}
+.toast-enter-from,
+.toast-leave-to {
+  transform: translateY(10px);
+  opacity: 0;
+}
+
+@media (max-width: 1200px) {
+  .welcome-composition {
+    grid-template-columns: minmax(0, 1fr) minmax(320px, 1.12fr);
+    gap: 24px;
+  }
+  .chat-welcome h2 {
+    font-size: 34px;
+  }
+  .welcome-copy > .section-caption {
+    font-size: 8px;
+    letter-spacing: 0.7px;
+  }
+}
+@media (max-width: 1000px) {
+  .session-rail.open {
+    animation: popover-in 180ms var(--ease-settle);
+    background: #f4f6f2;
+    border-color: #dfe4da;
+  }
+}
+@media (min-width: 701px) and (max-height: 850px) {
+  .chat-welcome {
+    padding-top: 18px;
+    padding-bottom: 12px;
+  }
+  .prompt-heading {
+    margin-top: 24px;
+    margin-bottom: 10px;
+  }
+  .quick-prompts button {
+    min-height: 52px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+}
+@media (max-width: 700px) {
+  .nav-item {
+    color: #79837d;
+  }
+  .nav-item:hover {
+    color: #46554d;
+    background: #f4f6f2;
+  }
+  .nav-item.active,
+  .nav-item.active:hover {
+    color: #344940;
+    background: transparent;
+  }
+  .app-rail nav .selection-indicator {
+    background: #edf1eb;
+    border: 0;
+    border-radius: 5px;
+  }
+  .app-rail nav .selection-indicator::before {
+    width: 16px;
+    height: 2px;
+    left: calc(50% - 8px);
+    top: -3px;
+    background: #899c8d;
+  }
+  .chat-welcome {
+    padding-top: 25px;
+  }
+  .welcome-composition {
+    display: block;
+    position: relative;
+  }
+  .welcome-composition > .signal-study {
+    position: relative;
+    margin: 28px 0 0;
+    width: 100%;
+    max-width: 400px;
+  }
+  .chat-welcome h2 {
+    font-size: 30px;
+    line-height: 1.5;
+    margin-top: 20px;
+    letter-spacing: 0;
+  }
+  .chat-welcome p {
+    margin-top: 20px;
+    font-size: 12px;
+  }
+  .welcome-copy > .section-caption {
+    font-size: 8px;
+    letter-spacing: 0.9px;
+  }
+  .prompt-heading {
+    margin-top: 30px;
+    margin-bottom: 12px;
+    font-size: 10px;
+  }
+  .prompt-heading > span:last-child {
+    font-size: 8px;
+  }
+  .quick-prompts {
+    gap: 0;
+  }
+  .quick-prompts button {
+    min-height: 48px;
+    padding: 12px 0;
+  }
+  .task-detail .panel-heading h2 {
+    font-size: 18px;
+  }
+  .page-heading h1 {
+    font-size: 28px;
+  }
+  .setup-steps .selection-indicator {
+    border-radius: 5px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
