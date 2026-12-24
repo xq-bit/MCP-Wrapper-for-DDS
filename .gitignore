@@ -1,0 +1,52 @@
+# Python cache and local environments
+__pycache__/
+.env
+*.py[cod]
+.venv/
+venv/
+.local/
+
+# Generated IDL/TypeAdapter artifacts
+work/
+
+# Visual Studio local state and build directories
+.vs/
+**/.vs/
+**/x64/
+**/Win32/
+**/Debug/
+**/Release/
+**/build-check/
+*.user
+*.suo
+*.VC.db
+*.VC.VC.opendb
+
+# Native build products
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.obj
+*.idb
+*.tlog
+*.lib
+*.exp
+*.recipe
+*.log
+*.ddslog
+
+# Editor and operating-system files
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+Desktop.ini
+/TaskQueueDemo/TaskQueueDemo.vcxproj
+/TaskQueueDemo/TaskQueueDemo.vcxproj.filters
+
+# Vue frontend local dependencies and build output
+/frontend/node_modules/
+/frontend/dist/
+/frontend/test-results/
+/frontend/playwright-report/
